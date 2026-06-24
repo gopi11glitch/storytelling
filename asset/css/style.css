@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playpen+Sans:wght@100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.body html{
+    font-family: "Playpen Sans", cursive;
+   
+}
+
+.text-container{
+     background-color: #f0e6da;
+     padding: 50px 160px;
+     line-height: 96px;
+     font-family: "Playpen Sans", cursive;
+      font-weight: 600;
+      font-size: 3rem;
+      text-wrap-mode: wrap;
+
+
+   
+    color: #271568;
+    text-align: justify;
+    
+
+}
+.text-align-center{
+    text-align: center;
+}
+.p-20{
+    padding-bottom: 80px;
+}
+
+.bgimg-1{
+    background-image: url(../img/Idontwantahaircutcover.webp);
+    height: 100vh;
+}
+.bgimg-2{
+    background-image: url(../img/Idontwantahaircut1-2.webp);
+    height: 80vh;
+}
+.bgimg-3{
+    background-image: url(../img/Idontwantahaircut3-4.webp);
+    height: 500px;
+}
+.bgimg-4{
+    background-image: url(../img/Idontwantahaircut5-6.webp);
+    height: 500px;
+}
+
+
+.bgimg-1,.bgimg-2 ,.bgimg-3, .bgimg-4 {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    position: relative;
+
+}
